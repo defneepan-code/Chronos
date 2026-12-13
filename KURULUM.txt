@@ -1,0 +1,2 @@
+CHRONOS 11
+Bu klasördeki tüm dosyaları GitHub Pages deposunun köküne yükleyin. Settings > Pages > Deploy from a branch > main / root > Save. Yayınlanan HTTPS adresini iPhone Safari ile açın. Paylaş > Ana Ekrana Ekle. Canlı veriler internet ister. Eski dosya verileri güncel tahmin değildir.
