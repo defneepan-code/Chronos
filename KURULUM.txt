@@ -1,2 +1,4 @@
-CHRONOS 11
-Bu klasördeki tüm dosyaları GitHub Pages deposunun köküne yükleyin. Settings > Pages > Deploy from a branch > main / root > Save. Yayınlanan HTTPS adresini iPhone Safari ile açın. Paylaş > Ana Ekrana Ekle. Canlı veriler internet ister. Eski dosya verileri güncel tahmin değildir.
+İSTEĞE BAĞLI GERÇEK YAPAY ZEKÂ SUNUCUSU
+Python 3.10+ gerekir. Bu sunucu henüz yayınlanmamıştır; HTTPS sağlayan bir barındırma servisi gerekir. API kullanımı ücretli olabilir. GitHub Pages Python sunucusu çalıştırmaz.
+Barındırma ortamında gizli değişkenler: OPENAI_API_KEY (kendi API anahtarınız), OPENAI_MODEL (hesabınızda erişilebilir Responses API modeli), CHRONOS_TOKEN (en az 24 karakter rastgele erişim kodu), CHRONOS_ORIGIN (web uygulamanızın origin'i, ör. https://kullanici.github.io). Başlatma komutu: python server.py. PORT varsayılan 8080. HTTPS ters vekil veya barındırma hizmeti üzerinden sağlanır. Üretimde istek sınırı ve maliyet limiti ayarlayın.
+CHRONOS'ta isteğe bağlı bağlantı bölümüne HTTPS sunucu adresi /api/analyze ve erişim kodunu girin. API anahtarı telefona veya GitHub'a yazılmaz. Rapor dış kaynaklardan alınan verileri içerir; yapay zekâ yeni fiziksel tahmin üretmez, raporu yorumlar. Bu kodun canlı API erişimi denenmedi.
